@@ -50,4 +50,4 @@ Excel | PowerPoint | Confluence | GitHub
 ## ✅ Completed Forage Virtual Job Simulation (December 2026)
 ### Issued by Forage / Newton Consulting
 
-**[🔗 View Certificate](Certificate_Newton_Consulting.pdf)**
+**[🔗 View Certificate](https://github.com/SAIDHEERAJPAKA/RetailOps-Decoded-Newton-BA-Simulation/blob/main/Evidence%20to%20Impact_Certificate.pdf)**
