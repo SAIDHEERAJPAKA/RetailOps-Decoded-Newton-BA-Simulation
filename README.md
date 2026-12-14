@@ -29,7 +29,7 @@ The distribution centre was not the bottleneck. It delivered 96.8% of orders in 
 - **[Task 2: Operational Implementation Plan (PPT)](Task2__Marlow_Operational_Implementation_Plan_.pdf)**
 - **[Task 1](TASK1.pdf)**
 - **[Task 2](Task2.pdf)**
-- **[Project Overview, Findings and Reflection](Project Overview, Findings and Reflection_Final.pdf)**
+- **[Project Overview, Findings and Reflection](https://github.com/SAIDHEERAJPAKA/RetailOps-Decoded-Newton-BA-Simulation/blob/main/Project%20Overview%2C%20Findings%20and%20Reflection_Final.pdf)**
 
 ## Inputs / Evidence Files (Marlow Retail Group materials)
 - **[Central Region Availability Workbook (Excel)](Marlow_Central_Availability.xlsx)**
