@@ -42,3 +42,12 @@ The distribution centre was not the bottleneck. It delivered 96.8% of orders in 
 
 ## Tools Used
 Excel | PowerPoint | Confluence | GitHub
+
+---
+
+# 🏆 CERTIFIED: Newton Consulting — Evidence to Impact
+
+## ✅ Completed Forage Virtual Job Simulation (December 2026)
+### Issued by Forage / Newton Consulting
+
+**[🔗 View Certificate](Certificate_Newton_Consulting.pdf)**
