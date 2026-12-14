@@ -25,7 +25,7 @@ The client had a critical operational problem:-
 The distribution centre was not the bottleneck. It delivered 96.8% of orders in full. The real root cause was a store execution and prioritisation gap. Stock was in the building, but it was not reaching the shelf before lunch and evening demand peaks.
 
 ## Deliverables
-- **[Task 1: Operational Evidence Base Report (PPT)](Marlow_Operational_Evidence_Base_Report.pptx)**
+- **[Task 1: Operational Evidence Base Report (PPT)](Marlow_Task_1_Operational_Evidence_Base_.pdf)**
 - **[Task 2: Operational Implementation Plan (PPT)](Task2__Marlow_Operational_Implementation_Plan_.pdf)**
 - **[Task 1](PASTE_PAGE_1_LINK_HERE)**
 - **[Task 2](PASTE_PAGE_2_LINK_HERE)**
