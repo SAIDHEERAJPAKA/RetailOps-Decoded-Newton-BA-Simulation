@@ -37,8 +37,6 @@ The distribution centre was not the bottleneck. It delivered 96.8% of orders in 
 - **[Marlow Client Capability and Constraints (PDF)](https://github.com/SAIDHEERAJPAKA/RetailOps-Decoded-Newton-BA-Simulation/blob/main/Marlow%20Client%20Capability%20and%20Constraints%20Newton.pdf)**
 - **[Marlow Pilot Store Profiles (PDF)](https://github.com/SAIDHEERAJPAKA/RetailOps-Decoded-Newton-BA-Simulation/blob/main/Marlow%20Pilot%20Store%20Profiles%20Newton.pdf)**
 - **[Marlow Stakeholder Feedback Notes (PDF)](https://github.com/SAIDHEERAJPAKA/RetailOps-Decoded-Newton-BA-Simulation/blob/main/Marlow_Stakeholder_Feedback_Notes_Newton_Brand.pdf)**
-- **[Intended Order-to-Shelf Process (PDF)](Marlow_Intended_Order_to_Shelf_Process.pdf)**
-- **[Site Observation Notes (PDF)](Marlow_Site_Observation_Notes.pdf)**
 
 ## Tools Used
 Excel | PowerPoint | Confluence | GitHub
