@@ -27,9 +27,9 @@ The distribution centre was not the bottleneck. It delivered 96.8% of orders in 
 ## Deliverables
 - **[Task 1: Operational Evidence Base Report (PPT)](Marlow_Task_1_Operational_Evidence_Base_.pdf)**
 - **[Task 2: Operational Implementation Plan (PPT)](Task2__Marlow_Operational_Implementation_Plan_.pdf)**
-- **[Task 1](PASTE_PAGE_1_LINK_HERE)**
-- **[Task 2](PASTE_PAGE_2_LINK_HERE)**
-- **[Project Overview, Findings and Reflection](PASTE_PAGE_3_LINK_HERE)**
+- **[Task 1](TASK1.pdf)**
+- **[Task 2](Task2.pdf)**
+- **[Project Overview, Findings and Reflection](Project Overview, Findings and Reflection_Final.pdf)**
 
 ## Inputs / Evidence Files (Marlow Retail Group materials)
 - **[Central Region Availability Workbook (Excel)](Marlow_Central_Availability.xlsx)**
